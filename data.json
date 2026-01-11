@@ -1,0 +1,19 @@
+{
+    "books": [
+        {
+            "type": "physical",
+            "id": "P1",
+            "title": "Python OOP",
+            "author": "Author A",
+            "available_copies": 2
+        }
+    ],
+    "members": [
+        {
+            "id": "M1",
+            "name": "Roshini",
+            "borrowed_books": []
+        }
+    ],
+    "loans": []
+}
