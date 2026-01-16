@@ -22,3 +22,8 @@ A Python project using Object-Oriented Programming (OOP) to manage books, member
    python -m pip install pytest
 2. Run tests:
    python -m pytest -v
+<<<<<<< HEAD
+=======
+
+## Project Structure
+>>>>>>> a518539 (Add README, tests, and run script)
